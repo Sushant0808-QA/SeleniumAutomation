@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [SuiteTest]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="SmokeTest(failed)">
+    <groups>
+      <run>
+        <include name="regr"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="Day45Group.Open_account_module">
+        <methods>
+          <include name="opnapp2"/>
+          <include name="opn_account_module"/>
+          <include name="add_acount"/>
+        </methods>
+      </class> <!-- Day45Group.Open_account_module -->
+    </classes>
+  </test> <!-- SmokeTest(failed) -->
+</suite> <!-- Failed suite [SuiteTest] -->

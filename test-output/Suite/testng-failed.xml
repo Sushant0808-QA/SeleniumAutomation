@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="Day47ListenerAndReport.ExtentReport"/>
+  </listeners>
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="Day47ListenerAndReport.Openapp">
+        <methods>
+          <include name="logout"/>
+          <include name="login"/>
+          <include name="openapp1"/>
+          <include name="closebrowser"/>
+          <include name="open_broswer"/>
+        </methods>
+      </class> <!-- Day47ListenerAndReport.Openapp -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
